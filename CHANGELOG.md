@@ -1,3 +1,27 @@
+## Version 1.4.8
+
+_December 6, 2026_
+
+### Improvements
+- Savvyshot starts a little faster and uses less memory in the background.
+- Update checks are faster and more reliable.
+
+### Fixes
+- Fixed a memory leak where closed pinned windows kept using memory.
+
+## Version 1.4.7
+
+_November 21, 2026_
+
+### Improvements
+
+- **More reliable license activation.** Activating and checking your license now goes through savvyshot.app, which also prepares Savvyshot for our new payment provider. Your existing license key keeps working.
+
+### Fixes
+
+- **Windows:** the maximize button works again, and hovering over it shows the Windows 11 Snap Layouts menu. Double-clicking the toolbar maximizes and restores the window.
+- Fixed a crash when dragging a gradient color onto, or past, the "+" button. The color now lands at the end of the list.
+
 ## Version 1.4.6
 
 _November 7, 2026_
